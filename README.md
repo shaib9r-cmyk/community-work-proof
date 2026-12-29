@@ -32,6 +32,18 @@ My profile as it appears inside the Alam Thanawy Facebook group, with the modera
 
 The group itself: a public group with 43,139 members, showing the admin controls on my account. What it proves: I moderate a 43,139-member Arabic community.
 
+## 5. One State North Africa ranks
+
+![One State North Africa server selection screen showing Responsible Shady on Glendale NAF and Lomita NAF, and Administrator Shady on Bell NAF](images/06-one-state-north-africa-ranks.jpg)
+
+The in-game server selection screen for One State North Africa shows my name with "Responsible" on Glendale NAF (707/1000) and Lomita NAF (863/1000), and "Administrator" on Bell NAF (438/1000). The other visible server cards show no role for me. What it proves: I hold those Responsible and Administrator roles in One State North Africa.
+
+## 6. One State Middle East membership and Moderator role
+
+![One State Middle East server selection screen showing Moderator Shady on Covina ME, with account-name labels on five other servers obscured](images/07-one-state-middle-east-membership.jpg)
+
+The in-game server selection screen for One State Middle East shows "Moderator Shady" on Covina ME. The account-name labels on Hemet ME, Solano ME, Redland ME, Homeland ME, and Lomita ME are obscured. The small numbers are player levels, not ranks. What it proves: I am a member of One State Middle East and hold the Moderator role on Covina ME.
+
 ## A note on these screenshots
 
 They are captures from my own accounts. Other people's names and handles are blurred where they were not needed to make the point. My own handle (admshady) and my Discord ID are left visible so the records can be matched to me.
